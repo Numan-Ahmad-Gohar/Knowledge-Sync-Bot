@@ -1,0 +1,30 @@
+# Environment variables with API keys
+.env
+.env.local
+.env.*.local
+
+# Python virtual environment
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Vector store and data files
+*.pkl
+vectorstore.pkl
+data/vectorstore.pkl
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
